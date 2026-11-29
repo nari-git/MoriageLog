@@ -606,6 +606,12 @@
                                    "unversioned":  4,
                                    "publishedAt":  "2026-11-27T02:38:56Z",
                                    "recordedAt":  "2026-11-28T20:23:13Z"
+                               },
+                     "2.0.1":  {
+                                   "versioned":  26,
+                                   "unversioned":  1,
+                                   "publishedAt":  "2026-11-27T19:54:13Z",
+                                   "recordedAt":  "2026-11-29T12:19:29Z"
                                }
                  }
 }
