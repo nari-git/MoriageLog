@@ -648,6 +648,12 @@
                                    "unversioned":  12,
                                    "publishedAt":  "2026-12-05T17:30:11Z",
                                    "recordedAt":  "2026-12-13T11:05:23Z"
+                               },
+                     "2.0.8":  {
+                                   "versioned":  36,
+                                   "unversioned":  14,
+                                   "publishedAt":  "2026-12-08T18:22:31Z",
+                                   "recordedAt":  "2026-12-16T16:40:13Z"
                                }
                  }
 }
